@@ -17,7 +17,7 @@ It is a separate, independent product prototype, not an official university serv
 ![Actual mobile digest](docs/mobile-digest.png)
 ![Onboarding guide](docs/onboarding.png)
 
-**Public demo:** pending. No GitHub repository or Vercel deployment was created for this release. The source ZIP is reproducible locally.
+**Live demo:** [Open noticequay](https://noticequay.vercel.app/) · Public portfolio demonstration, static PWA with fictional data. The source and local setup are available below.
 
 ## What makes it useful
 
