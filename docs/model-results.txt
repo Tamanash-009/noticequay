@@ -1,0 +1,38 @@
+
+> noticequay@1.0.0 test
+> node --test tests/model.test.mjs
+
+✔ seed has 3 notices and two published snapshots (99.349163ms)
+✔ published old version does not inherit a new draft (5.061433ms)
+✔ new draft requires approval (5.381143ms)
+✔ attestation required (4.458755ms)
+✔ approval alone does not publish (2.558093ms)
+✔ approved latest can publish (2.219428ms)
+✔ published revision update replaces snapshot (4.717539ms)
+✔ changed version loses old approval (11.449286ms)
+✔ revision and approval preserve original state (5.564837ms)
+✔ withdraw removes published content without removing history (4.598316ms)
+✔ public projection contains no source evidence, internal note, source reference, approval, history, or draft (0.875681ms)
+✔ digest import strictly projects allowed fields (11.438022ms)
+✔ digest import rejects duplicate IDs (11.571702ms)
+✔ digest import rejects unsafe source link (7.16764ms)
+✔ draft import cannot import approval or published status (7.177028ms)
+✔ invalid Bengali field rejected (0.841006ms)
+✔ no source evidence rejected (0.631533ms)
+✔ invalid source scheme and credentials rejected (0.508092ms)
+✔ invalid dates and time rejected (0.958736ms)
+✔ IST converts across date boundary (0.573174ms)
+✔ calendar includes correct UTC and excludes draft/evidence (104.430374ms)
+✔ iCalendar escapes and UTF-8 folds lines within 75 bytes (3.216587ms)
+✔ diff records actual changed fields (20.145638ms)
+✔ no-op edit blocked (6.852167ms)
+✔ notice status tracks pending revision (0.356018ms)
+✔ hostile strings remain inert textual values (0.322635ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1185.608941
